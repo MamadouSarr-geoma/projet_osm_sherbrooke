@@ -1,82 +1,95 @@
 # [Titre du projet]
 
-> **À personnaliser :** remplacez les éléments entre crochets, adaptez les sections à votre projet et supprimez les consignes qui ne vous sont plus utiles.
+Exploitation et évaluation de la qualité des données géographiques OpenStreetMap à Sherbrooke
 
 ## Présentation
 
-Ce projet porte sur **[sujet ou territoire étudié]**. Il vise à **[objectif principal]**, en s’appuyant sur **[principales données ou méthodes]**, afin de **[résultat ou utilité attendue]**.
+Ce projet porte sur l'exploitation des données géographiques collaboratives OpenStreetMap (OSM) sur le territoire de la ville de Sherbrooke, au Québec. Il vise à extraire, organiser et évaluer la qualité des données relatives aux bâtiments, au réseau routier et aux points d'intérêt (POI), à l'aide de QGIS et de Python.
 
 ### Problématique
 
-[Formulez en une ou deux phrases la question à laquelle le projet cherche à répondre.]
+Dans quelle mesure les données OpenStreetMap permettent-elles de représenter les bâtiments, le réseau routier et les points d'intérêt de la ville de Sherbrooke ? Quelles sont leurs principales qualités et limites en matière de couverture, de cohérence géométrique et de richesse attributaire ?
 
 ### Objectifs
 
-- [Objectif 1]
-- [Objectif 2]
-- [Objectif 3, si nécessaire]
-
+- Extraire et organiser les données OpenStreetMap relatives aux bâtiments, au réseau routier et aux points d'intérêt de Sherbrooke.
+- Explorer les données et évaluer leur qualité géométrique et attributaire.
+- Produire des indicateurs descriptifs et des cartes thématiques permettant d'illustrer les caractéristiques et les limites des données étudiées.
+- 
 ### Périmètre et limites
 
-- **Territoire et période étudiés :** [à préciser]
-- **Résultats attendus :** [cartes, indicateurs, analyse, outil, etc.]
-- **Limites connues :** [données manquantes, échelle, hypothèses ou autres limites]
-
+-Ville de Sherbrooke, Québec. Les données seront étudiées selon leur état à la date de leur acquisition.
+-Couches géographiques organisées, tableaux descriptifs, indicateurs de qualité, cartes thématiques et interprétation des résultats.
+- Couverture potentiellement incomplète, attributs parfois absents, qualité variable selon les secteurs et absence de validation exhaustive sur le terrain.
 ## Architecture du système
 
-```mermaid
 flowchart TD
-    A[Document PDF ou PNG] --> B[Détection des cartouches]
-    B --> C{Cartouche détecté ?}
-    C -->|Oui| D[Extraction du cartouche]
-    C -->|Non| E[Validation manuelle]
-    D --> F[OCR]
-    F --> G[Analyse par un LLM local]
-    G --> H[Export JSON]
-```
+    A[Définition du territoire de Sherbrooke] --> B[Identification des données OpenStreetMap]
+    B --> C[Acquisition des données]
+    C --> D[Extraction des bâtiments, routes et POI]
+    D --> E[Exploration et préparation des données]
+    E --> F[Contrôle de la qualité géométrique et attributaire]
+    F --> G[Calcul des indicateurs descriptifs]
+    G --> H[Cartographie thématique]
+    H --> I[Interprétation des résultats]
+    I --> J[Documentation et présentation finale]
 
-## Équipe
-
-Choisissez la section qui convient et supprimez l’autre.
-
-### Projet individuel
-
-- **Auteur ou autrice :** [nom]
-- **Contact :** [facultatif]
 
 ### Projet en équipe
 
 | Membre | Rôle ou responsabilités |
 | --- | --- |
-| [Nom] | [Responsabilités principales] |
-| [Nom] | [Responsabilités principales] |
+| Mamadou Sarr | Acquisition, exploration et traitement des données OpenStreetMap, participation à l'évaluation de la qualité. |
+| Aminata Sy | Documentation des sources, analyse des attributs, participation aux indicateurs et à la cartographie. |
 
-Répartissez le travail et convenez d’un mode de communication. Les responsabilités peuvent évoluer ; gardez cette section à jour.
+Les responsabilités pourront être ajustées selon l'avancement du projet et les décisions prises en équipe.
 
 ## Bien démarrer
 
-1. **Clarifiez le projet** dans [la définition du projet](docs/project-definition.md) : besoin, question, objectifs et périmètre.
-2. **Inventoriez les données** dans [l’analyse des données](docs/data-assessment.md) : sources, formats, dates, qualité, unités et système de coordonnées de référence (CRS).
-3. **Décrivez l’approche** dans [la conception de la solution](docs/solution-design.md) : traitements, résultats attendus et tests.
-4. **Préparez l’environnement** : choisissez les outils nécessaires au projet et documentez leur installation ainsi que les commandes pour exécuter le travail.
-5. **Avancez par petites étapes** : vérifiez les données et les résultats à chaque étape, puis consignez les décisions et les prochaines actions dans [le journal du projet](docs/project-journal.md).
+## Bien démarrer
 
-Ne supposez pas que les données sont compatibles parce qu’elles s’ouvrent : vérifiez notamment leur CRS, leur emprise, leurs unités et leurs limites avant de les analyser.
+1. **Clarifier le projet** dans [la définition du projet](docs/project-definition.md) : problématique, objectifs, territoire étudié et méthodologie générale.
+2. **Inventorier les données** dans [l'analyse des données](docs/data-assessment.md) : sources OpenStreetMap, types de données, formats, dates d'acquisition, licences et qualité.
+3. **Décrire l'approche** dans [la conception de la solution](docs/solution-design.md) : acquisition, extraction, préparation, contrôle qualité et production cartographique.
+4. **Préparer l'environnement** : configurer Python, QGIS et les bibliothèques nécessaires au traitement des données géographiques.
+5. **Avancer par petites étapes** : vérifier les données et les résultats à chaque étape, puis consigner les décisions et les prochaines actions dans [le journal du projet](docs/project-journal.md).
+
+Ne supposez pas que les données sont compatibles parce qu'elles s'ouvrent : vérifiez notamment leur CRS, leur emprise, leurs unités et leurs limites avant de les analyser.
 
 ### Validation des développements
 
-Après chaque exécution de tests, l’assistant IA présente les résultats et demande au développeur de les valider, soit en consultant le rapport, soit en effectuant une vérification manuelle. Une tâche ou une milestone ne passe à `Terminé` qu’après cette confirmation. Si les tests automatisés ne sont pas disponibles, l’assistant propose des étapes de test manuel et attend le retour du développeur.
+Après chaque étape de traitement, les membres de l'équipe vérifient et valident les résultats obtenus.
+
+Les vérifications portent notamment sur :
+- La bonne acquisition et l'ouverture des données OpenStreetMap.
+- La cohérence des géométries et des attributs.
+- La validité des systèmes de coordonnées (CRS).
+- La fiabilité des indicateurs descriptifs calculés.
+- La conformité des cartes et des résultats aux objectifs du projet.
+
+Une tâche ou une étape ne passe au statut `Terminé` qu'après vérification et validation par l'équipe.
+
+Si les tests automatisés ne sont pas disponibles, des vérifications manuelles sont réalisées dans QGIS ou à l'aide de scripts Python.
 
 ## Données et reproductibilité
 
-- Le `.gitignore` exclut le contenu de `data/` ; seuls les fichiers `.gitkeep` des répertoires `raw/`, `processed/` et `outputs/` préservent la structure dans Git. Ne forcez pas l’ajout de données au dépôt.
-- Ne commitez aucun jeu de données, même s’il est petit. Documentez plutôt sa provenance, sa licence et les étapes permettant de l’obtenir. L’assistant IA doit refuser d’aider à committer des données et peut aider à préparer cette documentation ou un procédé de récupération.
-- Ne commitez jamais de secrets : mots de passe, jetons, clés privées ou fichiers de configuration contenant des identifiants. Le `.gitignore` exclut notamment les `.env`, fichiers `credentials.*` et `secrets.*`, ainsi que les clés et certificats privés. Un `.env.example` doit contenir uniquement des valeurs fictives ou vides ; l’assistant IA doit vérifier le contenu des fichiers avant un commit.
-- Documentez la provenance, la date, la licence et les limites de chaque source de données.
-- Ne versionnez pas de données confidentielles, personnelles ou dont la redistribution n’est pas autorisée.
-- Évitez d’ajouter au dépôt de gros fichiers reproductibles ou téléchargeables ; expliquez plutôt où les obtenir et comment les préparer.
-- Conservez les données originales sans les modifier. Placez les données préparées et les résultats dans les répertoires correspondants.
-- Notez les versions des outils et les étapes nécessaires pour reproduire les résultats.
+### Sources des données du projet
+
+Les données géographiques seront principalement issues d'OpenStreetMap.
+
+Les catégories de données envisagées sont :
+- Bâtiments.
+- Réseau routier.
+- Points d'intérêt (POI).
+
+Pour chaque jeu de données, l'équipe documentera :
+- La source et le lien d'accès.
+- La date d'acquisition.
+- Le format des données.
+- La licence applicable.
+- Le système de coordonnées de référence (CRS).
+- Les limites et les problèmes de qualité identifiés.
+NB: Les catégories et les sources restent à confirmer après l'exploration des données.
 
 ## Travail avec Git
 
@@ -95,9 +108,6 @@ Après chaque exécution de tests, l’assistant IA présente les résultats et 
 - Évitez de modifier simultanément les mêmes fichiers ; prévenez l’équipe si un fichier partagé doit changer.
 - En cas de conflit, comparez les changements et convenez de la version à conserver au lieu de choisir au hasard.
 
-### En projet individuel
-
-Utilisez aussi des commits comme points de sauvegarde et notez les décisions importantes. Cela facilite le suivi et le retour à une version antérieure.
 
 ## Structure du dépôt
 
@@ -106,12 +116,12 @@ Adaptez cette structure si le projet le nécessite.
 ```text
 .
 ├── data/
-│   ├── raw/         # Données sources (non modifiées)
+│   ├── raw/         # Données OSM originales
 │   ├── processed/   # Données préparées
 │   └── outputs/     # Résultats produits
-├── docs/            # Cadrage, données, conception et journal
-├── src/             # Code source
-├── tests/           # Tests
+├── docs/            # Documentation du projet
+├── src/             # Scripts Python
+├── tests/           # Vérifications
 └── dashboard/       # Page HTML et données du tableau de bord
     ├── index.html
     └── dashboard-data.json
@@ -149,11 +159,13 @@ Ajoutez les décisions confirmées et les points structurants à suivre au journ
 
 ## Outils et exécution
 
-- **Langage ou environnement :** [à préciser]
-- **Bibliothèques et logiciels :** [à préciser, seulement ceux réellement utilisés]
-- **Installation :** [ajouter les étapes ou commandes nécessaires]
-- **Exécution :** [indiquer les commandes ou étapes pour reproduire le traitement]
+## Outils et exécution
 
+- **Langage ou environnement :** Python 3.
+- **Bibliothèques et logiciels :** QGIS, Python, OSMnx et GeoPandas (selon les besoins du projet).
+- **Installation :** La configuration de l'environnement Python et l'installation des bibliothèques nécessaires seront documentées au fur et à mesure du projet.
+- **Exécution :** Les étapes d'acquisition, de préparation, d'analyse et de cartographie des données seront documentées afin de permettre la reproduction des traitements.
+- 
 ## Documentation du projet
 
 - [Définition du projet](docs/project-definition.md)
@@ -163,4 +175,8 @@ Ajoutez les décisions confirmées et les points structurants à suivre au journ
 
 ## Références et remerciements
 
-[Ajoutez les sources de données, références méthodologiques, licences et contributions externes pertinentes.]
+Les données géographiques utilisées dans ce projet proviendront principalement d'OpenStreetMap.
+
+Les sources de données, les licences, les références méthodologiques et les contributions externes seront précisées dans la documentation du projet.
+
+Nous remercions les contributeurs d'OpenStreetMap pour la mise à disposition des données géographiques collaboratives.
