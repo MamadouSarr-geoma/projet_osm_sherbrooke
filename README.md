@@ -1,5 +1,3 @@
-# [Titre du projet]
-
 Exploitation et évaluation de la qualité des données géographiques OpenStreetMap à Sherbrooke
 
 ## Présentation
@@ -15,14 +13,16 @@ Dans quelle mesure les données OpenStreetMap permettent-elles de représenter l
 - Extraire et organiser les données OpenStreetMap relatives aux bâtiments, au réseau routier et aux points d'intérêt de Sherbrooke.
 - Explorer les données et évaluer leur qualité géométrique et attributaire.
 - Produire des indicateurs descriptifs et des cartes thématiques permettant d'illustrer les caractéristiques et les limites des données étudiées.
-- 
+  
 ### Périmètre et limites
 
--Ville de Sherbrooke, Québec. Les données seront étudiées selon leur état à la date de leur acquisition.
--Couches géographiques organisées, tableaux descriptifs, indicateurs de qualité, cartes thématiques et interprétation des résultats.
-- Couverture potentiellement incomplète, attributs parfois absents, qualité variable selon les secteurs et absence de validation exhaustive sur le terrain.
+- **Territoire étudié :** ville de Sherbrooke, Québec. Les données seront étudiées selon leur état à la date de leur acquisition.
+- **Résultats attendus :** couches géographiques organisées, tableaux descriptifs, indicateurs de qualité, cartes thématiques et interprétation des résultats.
+- **Limites :** couverture potentiellement incomplète, attributs parfois absents, qualité variable selon les secteurs et absence de validation exhaustive sur le terrain.
+  
 ## Architecture du système
 
+```mermaid
 flowchart TD
     A[Définition du territoire de Sherbrooke] --> B[Identification des données OpenStreetMap]
     B --> C[Acquisition des données]
@@ -34,7 +34,6 @@ flowchart TD
     H --> I[Interprétation des résultats]
     I --> J[Documentation et présentation finale]
 
-
 ### Projet en équipe
 
 | Membre | Rôle ou responsabilités |
@@ -43,8 +42,6 @@ flowchart TD
 | Aminata Sy | Documentation des sources, analyse des attributs, participation aux indicateurs et à la cartographie. |
 
 Les responsabilités pourront être ajustées selon l'avancement du projet et les décisions prises en équipe.
-
-## Bien démarrer
 
 ## Bien démarrer
 
@@ -72,6 +69,23 @@ Une tâche ou une étape ne passe au statut `Terminé` qu'après vérification e
 Si les tests automatisés ne sont pas disponibles, des vérifications manuelles sont réalisées dans QGIS ou à l'aide de scripts Python.
 
 ## Données et reproductibilité
+
+Les données géographiques utilisées dans ce projet proviendront principalement d'OpenStreetMap (OSM).
+
+Les informations suivantes seront documentées afin de faciliter la reproductibilité des analyses :
+
+- **Source des données :** OpenStreetMap.
+- **Territoire :** ville de Sherbrooke, Québec, Canada.
+- **Thèmes étudiés :** bâtiments, réseau routier et points d'intérêt (POI).
+- **Date d'acquisition :** date exacte à laquelle les données seront téléchargées.
+- **Formats des données :** formats géographiques adaptés aux traitements réalisés.
+- **Préparation :** description des opérations de nettoyage, de vérification et de transformation effectuées.
+- **Traitements :** scripts Python, outils QGIS et paramètres utilisés.
+- **Résultats :** tableaux, indicateurs de qualité et cartes thématiques produits.
+
+Les données brutes seront conservées séparément des données traitées et des résultats afin de faciliter le suivi des différentes étapes du projet.
+
+Les sources, les licences et les éventuelles limites des données seront précisées dans la documentation.
 
 ### Sources des données du projet
 
@@ -159,13 +173,11 @@ Ajoutez les décisions confirmées et les points structurants à suivre au journ
 
 ## Outils et exécution
 
-## Outils et exécution
-
 - **Langage ou environnement :** Python 3.
 - **Bibliothèques et logiciels :** QGIS, Python, OSMnx et GeoPandas (selon les besoins du projet).
 - **Installation :** La configuration de l'environnement Python et l'installation des bibliothèques nécessaires seront documentées au fur et à mesure du projet.
 - **Exécution :** Les étapes d'acquisition, de préparation, d'analyse et de cartographie des données seront documentées afin de permettre la reproduction des traitements.
-- 
+  
 ## Documentation du projet
 
 - [Définition du projet](docs/project-definition.md)
