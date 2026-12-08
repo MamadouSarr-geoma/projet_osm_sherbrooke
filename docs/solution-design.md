@@ -1,29 +1,58 @@
 # Conception de la solution
 
-Remplacez les indications entre crochets par les informations connues. Si un choix reste à faire, indiquez-le.
-
 ## 1. Résultats attendus
 
-*But : préciser les livrables du projet, leur format et leur utilité.*
+Le projet vise à produire des données géographiques organisées, des indicateurs descriptifs et des cartes permettant d'évaluer certaines caractéristiques des données OpenStreetMap sur le territoire de Sherbrooke.
 
 | Résultat ou livrable | Description et format | Objectif auquel il répond |
 | --- | --- | --- |
-| [Nom du résultat] | [Description, format ou « à préciser »] | [Objectif concerné] |
+| Données géographiques des bâtiments | Couche vectorielle contenant les bâtiments extraits d'OpenStreetMap. Format à préciser après acquisition. | Extraire et organiser les données relatives aux bâtiments. |
+| Données géographiques du réseau routier | Couche vectorielle représentant les routes et leurs attributs disponibles. Format à préciser après acquisition. | Examiner la représentation et les caractéristiques du réseau routier. |
+| Données géographiques des points d'intérêt | Couche vectorielle des POI disponibles sur le territoire étudié. Format à préciser après acquisition. | Analyser la répartition et les attributs des points d'intérêt. |
+| Tableau d'indicateurs descriptifs | Tableau présentant des informations sur la couverture, la géométrie et les attributs des données. Format à préciser. | Évaluer les caractéristiques et certaines dimensions de la qualité des données. |
+| Cartes thématiques | Cartes produites avec QGIS pour représenter les bâtiments, les routes et les points d'intérêt. Format PDF ou image à préciser. | Visualiser la distribution spatiale des données et leurs particularités. |
+| Rapport final | Document présentant la méthodologie, les résultats, les cartes et leur interprétation. Format PDF. | Présenter les résultats et les limites de l'évaluation. |
 
 ## 2. Flux de traitement
 
-*But : décrire les principales étapes, des données d’entrée aux résultats.*
+Le traitement sera réalisé à partir des données OpenStreetMap couvrant le territoire de Sherbrooke. Les principales étapes prévues sont les suivantes :
 
-Vous pouvez aussi ajouter un schéma Mermaid pour illustrer le flux de traitement.
-
-| Étape | Données d’entrée | Traitement prévu | Résultat |
+| Étape | Données d'entrée | Traitement prévu | Résultat |
 | --- | --- | --- | --- |
-| [Étape] | [Données utilisées] | [Opération prévue] | [Donnée ou livrable produit] |
+| 1. Définition du territoire | Limite administrative de Sherbrooke | Définir et vérifier le périmètre de l'étude. | Zone d'étude délimitée. |
+| 2. Acquisition des données | Données OpenStreetMap | Extraire les bâtiments, le réseau routier et les points d'intérêt. | Données géographiques brutes. |
+| 3. Organisation des données | Données géographiques brutes | Classer les données par catégorie et vérifier les formats et systèmes de coordonnées. | Données organisées. |
+| 4. Exploration des données | Couches de bâtiments, routes et POI | Examiner les géométries, les attributs et la distribution spatiale. | Première description des données. |
+| 5. Évaluation de la qualité | Données organisées et explorées | Examiner la couverture, la cohérence géométrique et la richesse des attributs. | Indicateurs et constats sur la qualité des données. |
+| 6. Production cartographique | Données traitées et indicateurs | Réaliser des cartes thématiques dans QGIS. | Cartes des différentes catégories de données. |
+| 7. Interprétation | Tableaux, indicateurs et cartes | Interpréter les résultats et identifier les limites des données. | Analyse des résultats et conclusions. |
+
+### Schéma du flux de traitement
+
+```mermaid
+flowchart TD
+    A[Définition du territoire de Sherbrooke] --> B[Acquisition des données OpenStreetMap]
+    B --> C[Extraction des bâtiments, routes et POI]
+    C --> D[Organisation et préparation des données]
+    D --> E[Exploration géométrique et attributaire]
+    E --> F[Évaluation de la qualité]
+    F --> G[Calcul des indicateurs descriptifs]
+    G --> H[Production des cartes thématiques]
+    H --> I[Interprétation des résultats]
+    I --> J[Rapport final]
+```
 
 ## 3. Tests et vérifications
 
-*But : prévoir comment vérifier que les traitements fonctionnent et que les résultats sont cohérents.*
+Des vérifications seront réalisées à différentes étapes du traitement afin de s'assurer que les données utilisées sont exploitables et que les résultats produits sont cohérents.
 
-| Élément à vérifier | Vérification prévue | Résultat attendu |
+| Vérification | Méthode prévue | Résultat attendu |
 | --- | --- | --- |
-| [Données, CRS, géométries ou résultat] | [Comment vérifier] | [Résultat attendu] |
+| Vérification du périmètre | Comparer l'emprise des données avec la limite administrative de Sherbrooke. | Les données correspondent au territoire étudié. |
+| Vérification des géométries | Examiner les géométries et rechercher les objets invalides ou vides dans QGIS. | Identifier les éventuelles anomalies géométriques. |
+| Vérification des systèmes de coordonnées | Contrôler le système de coordonnées de chaque couche. | Utiliser des systèmes de coordonnées cohérents pour les analyses. |
+| Vérification des attributs | Examiner les champs disponibles et repérer les valeurs manquantes. | Identifier les attributs incomplets ou absents. |
+| Vérification des doublons | Rechercher les entités géographiques potentiellement dupliquées. | Repérer les éventuels doublons. |
+| Vérification des résultats | Comparer les tableaux d'indicateurs et les représentations cartographiques avec les données sources. | Obtenir des résultats cohérents et interprétables. |
+
+Les tests seront effectués après l'acquisition et la préparation des données. Les anomalies observées, les corrections éventuellement réalisées et les limites constatées seront documentées dans le rapport final.
