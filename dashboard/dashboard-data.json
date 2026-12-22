@@ -1,143 +1,4454 @@
 {
-  "project_name": "Mon petit projet de programmation",
-  "phase": "Cadrage du projet",
-  "progress": 0,
-  "steps": [
+  "inventaire": [
     {
-      "id": "M-01",
-      "name": "Cadrage du projet",
-      "status": "En cours",
-      "substeps": [
-        {
-          "name": "Définition du projet",
-          "substeps": [
-            { "id": "T-001", "name": "Titre du projet", "status": "À faire" },
-            { "id": "T-002", "name": "Contexte et besoin", "status": "À faire" },
-            { "id": "T-003", "name": "Problématique", "status": "À faire" },
-            { "id": "T-004", "name": "Objectifs", "status": "À faire" },
-            { "id": "T-005", "name": "Périmètre", "status": "À faire" },
-            { "id": "T-006", "name": "Résultats attendus", "status": "À faire" },
-            { "id": "T-007", "name": "Contraintes et questions ouvertes", "status": "À faire" }
-          ]
-        },
-        {
-          "name": "Analyse des données",
-          "substeps": [
-            { "id": "T-008", "name": "Sources des données", "status": "À faire" },
-            { "id": "T-009", "name": "Description et adéquation", "status": "À faire" },
-            { "id": "T-010", "name": "Système de coordonnées et unités", "status": "À faire" },
-            { "id": "T-011", "name": "Qualité, limites et risques", "status": "À faire" }
-          ]
-        },
-        {
-          "name": "Conception de la solution",
-          "substeps": [
-            { "id": "T-012", "name": "Résultats attendus", "status": "À faire" },
-            { "id": "T-013", "name": "Flux de traitement", "status": "À faire" },
-            { "id": "T-014", "name": "Tests et vérifications", "status": "À faire" }
-          ]
-        }
-      ]
+      "fichier": "OSM_amenity_polygones.gpkg",
+      "table": "amenity_sherbrooke",
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "scr": "EPSG:4326",
+      "champs_tags": 182,
+      "sha256": "49c92e0d8afdfd1a42537c254afe89c5fe88c79d9b54aac4872bc43f7be1108c",
+      "xmin": -72.1042301,
+      "ymin": 45.2992854,
+      "xmax": -71.8119118,
+      "ymax": 45.5105604,
+      "brut": 2950,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 191,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 2759
     },
     {
-      "id": "M-02",
-      "name": "Développement",
-      "status": "À faire",
-      "substeps": [
-        {
-          "name": "Préparation technique",
-          "substeps": [
-            { "id": "T-015", "name": "Configurer l’environnement et les outils nécessaires", "status": "À faire" },
-            { "id": "T-016", "name": "Documenter l’installation et les commandes d’exécution", "status": "À faire" }
-          ]
-        },
-        {
-          "name": "Mise en œuvre",
-          "substeps": [
-            { "id": "T-017", "name": "Mettre en place la structure du code", "status": "À faire" },
-            { "id": "T-018", "name": "Réaliser les traitements prévus dans le flux", "status": "À faire" },
-            { "id": "T-019", "name": "Produire les résultats intermédiaires et finaux", "status": "À faire" }
-          ]
-        }
-      ]
+      "fichier": "OSM_amenity_lignes.gpkg",
+      "table": "amenity_sherbrooke",
+      "theme": "amenity",
+      "geometrie": "lignes",
+      "scr": "EPSG:4326",
+      "champs_tags": 42,
+      "sha256": "d531022859253bc5de3e7523cdb744deee3b46424fb91857b9380a50e7a1e960",
+      "xmin": -72.094906,
+      "ymin": 45.3041423,
+      "xmax": -71.8119118,
+      "ymax": 45.5099104,
+      "brut": 477,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 423,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 54
     },
     {
-      "id": "M-03",
-      "name": "Tests et validation",
-      "status": "À faire",
-      "substeps": [
-        {
-          "name": "Tests du code et des traitements",
-          "substeps": [
-            { "id": "T-020", "name": "Tester les fonctions et les étapes de traitement", "status": "À faire" },
-            { "id": "T-021", "name": "Vérifier les formats des données en entrée et en sortie", "status": "À faire" }
-          ]
-        },
-        {
-          "name": "Vérifications géomatiques",
-          "substeps": [
-            { "id": "T-022", "name": "Vérifier les CRS, unités et géométries", "status": "À faire" },
-            { "id": "T-023", "name": "Contrôler la cohérence des résultats avec les objectifs", "status": "À faire" }
-          ]
-        },
-        {
-          "name": "Reproductibilité",
-          "substeps": [
-            { "id": "T-024", "name": "Rejouer le traitement en suivant les instructions du projet", "status": "À faire" }
-          ]
-        }
-      ]
+      "fichier": "OSM_amenity_points.gpkg",
+      "table": "amenity_sherbrooke",
+      "theme": "amenity",
+      "geometrie": "points",
+      "scr": "EPSG:4326",
+      "champs_tags": 251,
+      "sha256": "f0a1694884e293b5d3a81f50d0be6d9f556c4fa9633b0033bc7e6b59e83b77d2",
+      "xmin": -72.0992916,
+      "ymin": 45.3018852,
+      "xmax": -71.8286835,
+      "ymax": 45.5182224,
+      "brut": 1524,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 244,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 12,
+      "retenues": 1280
     },
     {
-      "id": "M-04",
-      "name": "Documentation et restitution",
-      "status": "À faire",
-      "substeps": [
-        {
-          "name": "Documentation",
-          "substeps": [
-            { "id": "T-025", "name": "Documenter les méthodes, paramètres et hypothèses", "status": "À faire" },
-            { "id": "T-026", "name": "Documenter les sources, licences et limites des données", "status": "À faire" }
-          ]
-        },
-        {
-          "name": "Restitution",
-          "substeps": [
-            { "id": "T-027", "name": "Préparer les livrables prévus pour le projet", "status": "À faire" },
-            { "id": "T-028", "name": "Présenter les résultats et leurs limites", "status": "À faire" }
-          ]
-        }
-      ]
+      "fichier": "OSM_buildings_polygones.gpkg",
+      "table": "Buildings_polygones",
+      "theme": "building",
+      "geometrie": "polygones",
+      "scr": "EPSG:4326",
+      "champs_tags": 210,
+      "sha256": "bb944e85e7928f0022e85a7f23ea517354bc0dd82c878fd8765e601359e796d1",
+      "xmin": -72.1084586,
+      "ymin": 45.2999516,
+      "xmax": -71.8092422,
+      "ymax": 45.5237101,
+      "brut": 59484,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 0,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 59484
+    },
+    {
+      "fichier": "OSM_buildings_lignes.gpkg",
+      "table": "OSM_buildings_lignes",
+      "theme": "building",
+      "geometrie": "lignes",
+      "scr": "EPSG:4326",
+      "champs_tags": 12,
+      "sha256": "d8b769d2d9f95528ed64b2fb1cc64c361101260c23d8a0380311c0f3b59003fc",
+      "xmin": -72.0104663,
+      "ymin": 45.3402754,
+      "xmax": -71.8475671,
+      "ymax": 45.4799185,
+      "brut": 34,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 34,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 0
+    },
+    {
+      "fichier": "OSM_buildings_points.gpkg",
+      "table": "OSM_buildings_points",
+      "theme": "building",
+      "geometrie": "points",
+      "scr": "EPSG:4326",
+      "champs_tags": 66,
+      "sha256": "5c05aadee2545f295b40fa04dad348f656c3a20bb5df448b8fd798316c049da1",
+      "xmin": -72.0992916,
+      "ymin": 45.3005507,
+      "xmax": -71.8302378,
+      "ymax": 45.5219247,
+      "brut": 1526,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 1465,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 61
+    },
+    {
+      "fichier": "OSM_heathcare_polygones.gpkg",
+      "table": "osmquery",
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "scr": "EPSG:4326",
+      "champs_tags": 32,
+      "sha256": "175d2c4d75e261d408c8f73bec15ea397cb76a9d219e870bdfcf4e1ee856a6fa",
+      "xmin": -71.9918955,
+      "ymin": 45.3696513,
+      "xmax": -71.8375004,
+      "ymax": 45.4506758,
+      "brut": 24,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 0,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 24
+    },
+    {
+      "fichier": "OSM_heathcare_points.gpkg",
+      "table": "osmquery",
+      "theme": "healthcare",
+      "geometrie": "points",
+      "scr": "EPSG:4326",
+      "champs_tags": 46,
+      "sha256": "72e1b9f555a3da1c3a18ba7ce5f1d608cdc2ca2c7a654cabaa9129fef89dfa76",
+      "xmin": -72.0096947,
+      "ymin": 45.3605024,
+      "xmax": -71.8447858,
+      "ymax": 45.4230477,
+      "brut": 72,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 0,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 72
+    },
+    {
+      "fichier": "OSM_routes_polygones.gpkg",
+      "table": "highway_sherbrooke",
+      "theme": "highway",
+      "geometrie": "polygones",
+      "scr": "EPSG:4326",
+      "champs_tags": 26,
+      "sha256": "536fa9652b081c62696505cd5c11cbd56841c06c110aeffa0da7fdeca82c3bca",
+      "xmin": -72.1040815,
+      "ymin": 45.3138013,
+      "xmax": -71.8302391,
+      "ymax": 45.4760648,
+      "brut": 39,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 5,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 34
+    },
+    {
+      "fichier": "OSM_routes_lignes.gpkg",
+      "table": "highway_sherbrooke",
+      "theme": "highway",
+      "geometrie": "lignes",
+      "scr": "EPSG:4326",
+      "champs_tags": 210,
+      "sha256": "9820411298a40951c6d16f7eba71b7cf7e8462b47ca8eabbbe9f762b876cb28d",
+      "xmin": -72.1544142,
+      "ymin": 45.2793481,
+      "xmax": -71.7826797,
+      "ymax": 45.5248042,
+      "brut": 22566,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 0,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 22566
+    },
+    {
+      "fichier": "OSM_routes_points.gpkg",
+      "table": "highway_sherbrooke",
+      "theme": "highway",
+      "geometrie": "points",
+      "scr": "EPSG:4326",
+      "champs_tags": 117,
+      "sha256": "9bbcf996824aedb6b7a2300a6ff6035333b7ab568d3ed66454e1b7aaecb65728",
+      "xmin": -72.1046487,
+      "ymin": 45.2800925,
+      "xmax": -71.7832147,
+      "ymax": 45.5211146,
+      "brut": 7945,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 1870,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 6075
+    },
+    {
+      "fichier": "OSM_shop_polygones.gpkg",
+      "table": "osmquery",
+      "theme": "shop",
+      "geometrie": "polygones",
+      "scr": "EPSG:4326",
+      "champs_tags": 69,
+      "sha256": "cc5cb6125fdd21124a6c67606a4519933094d8619efe7b203d8758ca50afe0ce",
+      "xmin": -72.092516,
+      "ymin": 45.3046038,
+      "xmax": -71.8307373,
+      "ymax": 45.4817709,
+      "brut": 169,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 0,
+      "cle_no": 3,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 166
+    },
+    {
+      "fichier": "OSM_shop_points.gpkg",
+      "table": "osmquery",
+      "theme": "shop",
+      "geometrie": "points",
+      "scr": "EPSG:4326",
+      "champs_tags": 118,
+      "sha256": "692e83618570e9b82e4af3c7de6b9389a18cdc0b6debc438d633f920117121fa",
+      "xmin": -72.0942758,
+      "ymin": 45.3014525,
+      "xmax": -71.8298589,
+      "ymax": 45.4743528,
+      "brut": 495,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 9,
+      "cle_no": 1,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 1,
+      "retenues": 485
+    },
+    {
+      "fichier": "OSM_tourism_polygones.gpkg",
+      "table": "osmquery",
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "scr": "EPSG:4326",
+      "champs_tags": 43,
+      "sha256": "51dd7b4c3c5eceda0fd8605b84079ba15a5f8a0c33dfd93ac899f2d3333d9de2",
+      "xmin": -72.045528,
+      "ymin": 45.3135161,
+      "xmax": -71.8159001,
+      "ymax": 45.465394,
+      "brut": 43,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 0,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 43
+    },
+    {
+      "fichier": "OSM_tourism_lignes.gpkg",
+      "table": "osmquery",
+      "theme": "tourism",
+      "geometrie": "lignes",
+      "scr": "EPSG:4326",
+      "champs_tags": 7,
+      "sha256": "c02a6b75eb3296882254ea9232d32aa118745b0eac09a610015c8a3d003d4db7",
+      "xmin": -72.0409709,
+      "ymin": 45.3135161,
+      "xmax": -71.8159001,
+      "ymax": 45.354866,
+      "brut": 12,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 12,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 0
+    },
+    {
+      "fichier": "OSM_tourism_points.gpkg",
+      "table": "osmquery",
+      "theme": "tourism",
+      "geometrie": "points",
+      "scr": "EPSG:4326",
+      "champs_tags": 60,
+      "sha256": "3e73eb61593ba3122dba297bf49cec44d5d842222aa60aa647dd340b971b292c",
+      "xmin": -72.0899878,
+      "ymin": 45.3350112,
+      "xmax": -71.8242218,
+      "ymax": 45.4762701,
+      "brut": 121,
+      "vide_brut": 0,
+      "invalide_brut": 0,
+      "doublon_id_brut": 0,
+      "cle_absente": 17,
+      "cle_no": 0,
+      "id_absent": 0,
+      "doublon_id": 0,
+      "vide": 0,
+      "echec_projection": 0,
+      "echec_geometrie": 0,
+      "degeneree": 0,
+      "reparees": 0,
+      "geometrie_identique": 0,
+      "retenues": 104
     }
   ],
-  "decisions": [
+  "qualite": [
     {
-      "id": "D-001",
-      "date": "Exemple",
-      "decision": "EXEMPLE FICTIF — Regrouper les couches préparées dans un GeoPackage",
-      "status": "Confirmée",
-      "reason": "Illustration d’un choix de format de stockage : un GeoPackage peut regrouper plusieurs couches dans un fichier. À confirmer selon les données, les usages et les outils du projet."
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "retenues": 2759,
+      "nom": 403,
+      "adresse": 253,
+      "tags": 13559,
+      "heures": 43,
+      "web": 106,
+      "tel": 109,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 4.914461761507793
     },
     {
-      "id": "D-002",
-      "date": "Exemple",
-      "decision": "EXEMPLE FICTIF — Choisir un traitement scripté ou un outil SIG",
-      "status": "En attente",
-      "reason": "À trancher après avoir clarifié les traitements, les compétences disponibles et les besoins de reproductibilité."
+      "theme": "amenity",
+      "geometrie": "lignes",
+      "retenues": 54,
+      "nom": 0,
+      "adresse": 0,
+      "tags": 147,
+      "heures": 0,
+      "web": 0,
+      "tel": 0,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 2.7222222222222223
     },
     {
-      "id": "D-003",
-      "date": "Exemple",
-      "decision": "EXEMPLE FICTIF — Choisir le CRS de travail pour l’analyse",
-      "status": "Reportée",
-      "reason": "À réexaminer lorsque le territoire, les données disponibles et les mesures à produire seront confirmés."
+      "theme": "amenity",
+      "geometrie": "points",
+      "retenues": 1280,
+      "nom": 426,
+      "adresse": 286,
+      "tags": 5802,
+      "heures": 65,
+      "web": 119,
+      "tel": 126,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 4.5328125
     },
     {
-      "id": "D-004",
-      "date": "Exemple",
-      "decision": "EXEMPLE FICTIF — Automatiser les mises à jour des données",
-      "status": "Suspendue",
-      "reason": "En attente d’informations sur la fréquence de mise à jour des sources et les conditions d’accès avant de définir l’architecture."
+      "theme": "building",
+      "geometrie": "polygones",
+      "retenues": 59484,
+      "nom": 711,
+      "adresse": 34057,
+      "tags": 134659,
+      "heures": 50,
+      "web": 123,
+      "tel": 118,
+      "niveaux": 373,
+      "type_precis": 58285,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 2.2637852195548382
+    },
+    {
+      "theme": "building",
+      "geometrie": "lignes",
+      "retenues": 0,
+      "nom": 0,
+      "adresse": 0,
+      "tags": 0,
+      "heures": 0,
+      "web": 0,
+      "tel": 0,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "retenues": 61,
+      "nom": 2,
+      "adresse": 35,
+      "tags": 189,
+      "heures": 2,
+      "web": 0,
+      "tel": 1,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 3.098360655737705
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "retenues": 24,
+      "nom": 23,
+      "adresse": 18,
+      "tags": 230,
+      "heures": 1,
+      "web": 7,
+      "tel": 8,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 9.583333333333334
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "retenues": 72,
+      "nom": 70,
+      "adresse": 63,
+      "tags": 658,
+      "heures": 10,
+      "web": 23,
+      "tel": 29,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 9.13888888888889
+    },
+    {
+      "theme": "highway",
+      "geometrie": "polygones",
+      "retenues": 34,
+      "nom": 4,
+      "adresse": 1,
+      "tags": 102,
+      "heures": 0,
+      "web": 0,
+      "tel": 0,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 3.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "retenues": 22566,
+      "nom": 6187,
+      "adresse": 0,
+      "tags": 95889,
+      "heures": 0,
+      "web": 1,
+      "tel": 0,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 13334,
+      "vitesse": 3267,
+      "voies": 5165,
+      "principales": 5705,
+      "principales_nom": 5185,
+      "principales_vitesse": 2861,
+      "principales_surface": 4847,
+      "principales_km": 1400.265013630893,
+      "principales_km_vitesse": 590.2380769523731,
+      "moy_tags": 4.249268811486306
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "retenues": 6075,
+      "nom": 1224,
+      "adresse": 2,
+      "tags": 19460,
+      "heures": 0,
+      "web": 0,
+      "tel": 0,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 3.203292181069959
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "retenues": 166,
+      "nom": 146,
+      "adresse": 112,
+      "tags": 1213,
+      "heures": 14,
+      "web": 33,
+      "tel": 36,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 7.307228915662651
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "retenues": 485,
+      "nom": 471,
+      "adresse": 350,
+      "tags": 3456,
+      "heures": 74,
+      "web": 141,
+      "tel": 146,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 7.125773195876289
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "retenues": 43,
+      "nom": 23,
+      "adresse": 19,
+      "tags": 224,
+      "heures": 1,
+      "web": 6,
+      "tel": 6,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 5.209302325581396
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "lignes",
+      "retenues": 0,
+      "nom": 0,
+      "adresse": 0,
+      "tags": 0,
+      "heures": 0,
+      "web": 0,
+      "tel": 0,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "retenues": 104,
+      "nom": 42,
+      "adresse": 11,
+      "tags": 427,
+      "heures": 1,
+      "web": 17,
+      "tel": 4,
+      "niveaux": 0,
+      "type_precis": 0,
+      "surface": 0,
+      "vitesse": 0,
+      "voies": 0,
+      "principales": 0,
+      "principales_nom": 0,
+      "principales_vitesse": 0,
+      "principales_surface": 0,
+      "principales_km": 0,
+      "principales_km_vitesse": 0,
+      "moy_tags": 4.105769230769231
     }
-  ]
+  ],
+  "categories": [
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "parking",
+      "n": 2300,
+      "long_km": 0.0,
+      "aire_m2": 6143981.47874734
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "school",
+      "n": 59,
+      "long_km": 0.0,
+      "aire_m2": 2283954.2171632317
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "social_facility",
+      "n": 42,
+      "long_km": 0.0,
+      "aire_m2": 719445.8110224425
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "place_of_worship",
+      "n": 41,
+      "long_km": 0.0,
+      "aire_m2": 71585.19235960906
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "parking_space",
+      "n": 37,
+      "long_km": 0.0,
+      "aire_m2": 4154.224583678006
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "shelter",
+      "n": 35,
+      "long_km": 0.0,
+      "aire_m2": 1038.9612868506447
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "restaurant",
+      "n": 27,
+      "long_km": 0.0,
+      "aire_m2": 13690.390212434606
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "fast_food",
+      "n": 25,
+      "long_km": 0.0,
+      "aire_m2": 9787.25795949121
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "fuel",
+      "n": 24,
+      "long_km": 0.0,
+      "aire_m2": 4384.930660654209
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "kindergarten",
+      "n": 18,
+      "long_km": 0.0,
+      "aire_m2": 34535.62062790377
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "recycling",
+      "n": 15,
+      "long_km": 0.0,
+      "aire_m2": 26574.374129221338
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "toilets",
+      "n": 14,
+      "long_km": 0.0,
+      "aire_m2": 428.46376374954707
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "car_wash",
+      "n": 11,
+      "long_km": 0.0,
+      "aire_m2": 1648.9588443524262
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "community_centre",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 14291.677687343967
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "bank",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 5819.189773078251
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "dentist",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 4620.6190381138
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "cafe",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 1958.1051239268272
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "clinic",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 6848.5511298193305
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "fire_station",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 4082.6242260526633
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "pharmacy",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 5821.4868955419515
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "bench",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 59.59285121220455
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "college",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 200950.29801390786
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "childcare",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 1192.6957838077215
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "hospital",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 568259.8323146085
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "university",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 2282594.9827866666
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "police",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 31943.495677268133
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "veterinary",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 2452.4819770008326
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "bar",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 641.3189625814848
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "cinema",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 62074.94032175513
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "marketplace",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 93321.75280364789
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "townhall",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 1905.191337390017
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "library",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 2816.5307199652307
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "bus_station",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 2490.333326175998
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "social_centre",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 1717.177904005628
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "bicycle_parking",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 137.2688341672765
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "pub",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 507.45256966952
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "waste_disposal",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 26.543669948528986
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "arts_centre",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1819.3159053856507
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "grave_yard",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 5143.601796120405
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "animal_shelter",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1953.6614777976647
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "studio",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 2683.171554466535
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "car_rental",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 212.56927886605263
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "service_station",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 263.5672288038768
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "nightclub",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 342.963735261932
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "taxi",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 274.09212103355094
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "fountain",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 101.8678301650798
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "crematorium",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 291.111974908039
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "weighbridge",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 95.92128976155072
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "sanitary_dump_station",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 88.86301989667118
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "post_office",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 235.35366066591814
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "boat_storage",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 33221.186963148415
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "research_institute",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 121390.54536578804
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "polygones",
+      "classe": "monastery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 34613.269296439365
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "lignes",
+      "classe": "bench",
+      "n": 53,
+      "long_km": 0.6153823177346665,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "lignes",
+      "classe": "weighbridge",
+      "n": 1,
+      "long_km": 0.02407874448182878,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bench",
+      "n": 274,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bicycle_parking",
+      "n": 118,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "waste_basket",
+      "n": 102,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "restaurant",
+      "n": 77,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "recycling",
+      "n": 71,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "fast_food",
+      "n": 59,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "post_box",
+      "n": 50,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "loading_dock",
+      "n": 39,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "charging_station",
+      "n": 33,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "fuel",
+      "n": 31,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "vending_machine",
+      "n": 28,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "toilets",
+      "n": 25,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bicycle_rental",
+      "n": 25,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "pharmacy",
+      "n": 24,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "cafe",
+      "n": 23,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bank",
+      "n": 18,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "shelter",
+      "n": 17,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "parking_space",
+      "n": 14,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "drinking_water",
+      "n": 13,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "university",
+      "n": 13,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "letter_box",
+      "n": 13,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "parking_entrance",
+      "n": 12,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "clinic",
+      "n": 12,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "atm",
+      "n": 10,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "car_sharing",
+      "n": 10,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bicycle_repair_station",
+      "n": 10,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "pub",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "dentist",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "post_office",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "community_centre",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "fountain",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bar",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "place_of_worship",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "school",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "public_bookcase",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "parking",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "library",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "car_wash",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "social_facility",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "kindergarten",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "childcare",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "fire_station",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "theatre",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "doctors",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "telephone",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "dojo",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "veterinary",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "driving_school",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "toy_library",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "arts_centre",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "studio",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "car_rental",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "waste_disposal",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "weighbridge",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "music_school",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "bus_station",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "public_bath",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "post_depot",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "cinema",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "taxi",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "stripclub",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "social_centre",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "ice_cream",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "townhall",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "police",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "events_venue",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "college",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "courthouse",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "payment_terminal",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "food_court",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "conference_centre",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "amenity",
+      "geometrie": "points",
+      "classe": "dressing_room",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "detached",
+      "n": 27766,
+      "long_km": 0.0,
+      "aire_m2": 4203989.420207395
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "shed",
+      "n": 7718,
+      "long_km": 0.0,
+      "aire_m2": 278031.35791677237
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "apartments",
+      "n": 5875,
+      "long_km": 0.0,
+      "aire_m2": 1641917.4106119983
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "garage",
+      "n": 5500,
+      "long_km": 0.0,
+      "aire_m2": 388626.3858089079
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "residential",
+      "n": 3251,
+      "long_km": 0.0,
+      "aire_m2": 588736.9686579553
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "semidetached_house",
+      "n": 2949,
+      "long_km": 0.0,
+      "aire_m2": 565706.3173887989
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "commercial",
+      "n": 1314,
+      "long_km": 0.0,
+      "aire_m2": 999497.9707495405
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "yes",
+      "n": 1199,
+      "long_km": 0.0,
+      "aire_m2": 401969.8019070998
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "bungalow",
+      "n": 888,
+      "long_km": 0.0,
+      "aire_m2": 143725.7871081372
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "static_caravan",
+      "n": 646,
+      "long_km": 0.0,
+      "aire_m2": 76841.61753523139
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "industrial",
+      "n": 589,
+      "long_km": 0.0,
+      "aire_m2": 1232708.5962490677
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "terrace",
+      "n": 414,
+      "long_km": 0.0,
+      "aire_m2": 122110.7150042737
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "roof",
+      "n": 276,
+      "long_km": 0.0,
+      "aire_m2": 23893.233104286977
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "farm_auxiliary",
+      "n": 206,
+      "long_km": 0.0,
+      "aire_m2": 69625.57600934387
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "barn",
+      "n": 113,
+      "long_km": 0.0,
+      "aire_m2": 66659.8720615589
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "retail",
+      "n": 81,
+      "long_km": 0.0,
+      "aire_m2": 193707.70626757006
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "school",
+      "n": 81,
+      "long_km": 0.0,
+      "aire_m2": 208280.10735910299
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "office",
+      "n": 81,
+      "long_km": 0.0,
+      "aire_m2": 77715.1889196216
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "house",
+      "n": 78,
+      "long_km": 0.0,
+      "aire_m2": 12859.277317506232
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "storage_tank",
+      "n": 65,
+      "long_km": 0.0,
+      "aire_m2": 23108.50634907264
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "greenhouse",
+      "n": 55,
+      "long_km": 0.0,
+      "aire_m2": 43881.18950718033
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "silo",
+      "n": 50,
+      "long_km": 0.0,
+      "aire_m2": 1288.3630404139913
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "university",
+      "n": 45,
+      "long_km": 0.0,
+      "aire_m2": 132435.1633033277
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "public",
+      "n": 36,
+      "long_km": 0.0,
+      "aire_m2": 41245.5096075882
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "church",
+      "n": 34,
+      "long_km": 0.0,
+      "aire_m2": 28066.111127114476
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "stable",
+      "n": 26,
+      "long_km": 0.0,
+      "aire_m2": 9912.666176134953
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "service",
+      "n": 24,
+      "long_km": 0.0,
+      "aire_m2": 13647.391963246191
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "hospital",
+      "n": 19,
+      "long_km": 0.0,
+      "aire_m2": 58133.10311297699
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "hotel",
+      "n": 10,
+      "long_km": 0.0,
+      "aire_m2": 14026.795398809976
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "kindergarten",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 4440.199027279683
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "garages",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 1276.7785772841453
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "college",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 25042.785603286407
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "farm",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 3586.7384903985076
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "cabin",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 282.8229359969264
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "warehouse",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 7074.178481636103
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "pavilion",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 1281.7332179894438
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "civic",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 7616.910317344824
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "ruins",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 869.6545013277791
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "construction",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 6492.003079659888
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "grandstand",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 2931.7640411297616
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "chapel",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 545.688612411439
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "armory",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 4962.726953572419
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "temple",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 544.9541711098282
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "hangar",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 6295.505167992436
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "parking",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 1106.7349870530888
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "noise_barrier",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 90.84708413522458
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "abandoned",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 218.57164023211226
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "cathedral",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 2532.2459488246823
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "mosque",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 274.16607956634834
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "sty",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1784.7770985662937
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "fire_station",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 17.216036051278934
+    },
+    {
+      "theme": "building",
+      "geometrie": "polygones",
+      "classe": "sugar_shack",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 163.6523516967427
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "yes",
+      "n": 31,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "storage_tank",
+      "n": 16,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "shed",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "residential",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "detached",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "static_caravan",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "building",
+      "geometrie": "points",
+      "classe": "retail",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "dentist",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 4620.619038115197
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "clinic",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 6474.871621115133
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "pharmacy",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 5821.486895542053
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "hospital",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 566282.95247214
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "physiotherapist",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 477.6028998703696
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "podiatrist",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 304.6600091443397
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "polygones",
+      "classe": "optometrist",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 599.163361515617
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "pharmacy",
+      "n": 22,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "alternative",
+      "n": 14,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "dentist",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "clinic",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "physiotherapist",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "doctor",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "podiatrist",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "audiologist",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "laboratory",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "yes",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "sleep_disorders",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "counselling",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "optometrist",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "healthcare",
+      "geometrie": "points",
+      "classe": "psychotherapist",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "polygones",
+      "classe": "pedestrian",
+      "n": 23,
+      "long_km": 0.0,
+      "aire_m2": 17652.783185883818
+    },
+    {
+      "theme": "highway",
+      "geometrie": "polygones",
+      "classe": "footway",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 1434.3419729697634
+    },
+    {
+      "theme": "highway",
+      "geometrie": "polygones",
+      "classe": "service",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 1600.7857960597612
+    },
+    {
+      "theme": "highway",
+      "geometrie": "polygones",
+      "classe": "raceway",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 16776.121431084524
+    },
+    {
+      "theme": "highway",
+      "geometrie": "polygones",
+      "classe": "rest_area",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 9588.698952473002
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "service",
+      "n": 9686,
+      "long_km": 753.397482434289,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "footway",
+      "n": 4437,
+      "long_km": 218.26268915897083,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "residential",
+      "n": 2879,
+      "long_km": 744.0769367982781,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "track",
+      "n": 1028,
+      "long_km": 369.86883729847614,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "path",
+      "n": 796,
+      "long_km": 157.59597686612176,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "tertiary",
+      "n": 739,
+      "long_km": 219.83008910775487,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "secondary",
+      "n": 733,
+      "long_km": 119.72940705616,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "cycleway",
+      "n": 479,
+      "long_km": 86.50999687058419,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "primary",
+      "n": 382,
+      "long_km": 75.30885117067514,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "motorway_link",
+      "n": 358,
+      "long_km": 45.71658645505963,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "steps",
+      "n": 308,
+      "long_km": 2.1646118477107534,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "motorway",
+      "n": 281,
+      "long_km": 105.2632607841755,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "unclassified",
+      "n": 242,
+      "long_km": 85.93627872455406,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "corridor",
+      "n": 106,
+      "long_km": 4.923519499573329,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "secondary_link",
+      "n": 54,
+      "long_km": 2.2751605376331736,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "primary_link",
+      "n": 30,
+      "long_km": 1.8616603652671886,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "construction",
+      "n": 8,
+      "long_km": 0.2562440828699951,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "tertiary_link",
+      "n": 7,
+      "long_km": 0.26678263133535995,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "proposed",
+      "n": 6,
+      "long_km": 1.6466990233006924,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "pedestrian",
+      "n": 3,
+      "long_km": 0.368939657102958,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "raceway",
+      "n": 2,
+      "long_km": 1.123104527232808,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "lignes",
+      "classe": "elevator",
+      "n": 2,
+      "long_km": 0.021192606587134045,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "stop",
+      "n": 1786,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "crossing",
+      "n": 1382,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "bus_stop",
+      "n": 1231,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "traffic_signals",
+      "n": 618,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "street_lamp",
+      "n": 541,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "turning_circle",
+      "n": 288,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "turning_loop",
+      "n": 93,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "give_way",
+      "n": 77,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "motorway_junction",
+      "n": 53,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "elevator",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "mini_roundabout",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "rest_area",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "speed_display",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "highway",
+      "geometrie": "points",
+      "classe": "traffic_signals;crossing",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "convenience",
+      "n": 29,
+      "long_km": 0.0,
+      "aire_m2": 7239.041211991163
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "mall",
+      "n": 14,
+      "long_km": 0.0,
+      "aire_m2": 139927.33593486762
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "car_repair",
+      "n": 14,
+      "long_km": 0.0,
+      "aire_m2": 8383.466643437103
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "car",
+      "n": 13,
+      "long_km": 0.0,
+      "aire_m2": 16789.732553068763
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "supermarket",
+      "n": 11,
+      "long_km": 0.0,
+      "aire_m2": 42182.46166393379
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "funeral_directors",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 4943.867222440196
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "garden_centre",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 179340.29661896056
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "hardware",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 15717.179958545836
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "storage_rental",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 27581.538813887222
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "electronics",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 5422.1168601483805
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "department_store",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 27251.6079666242
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "deli",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 822.3157115946524
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "interior_decoration",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 1306.3757193367928
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "books",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 4366.330041016452
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "kitchen",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 130.94638860202394
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "variety_store",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 2702.420377393253
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "hairdresser",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 344.0768810809823
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "florist",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 549.0907291781623
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "doityourself",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 12622.132101553398
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "motorcycle",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1843.259867714718
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "gas",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 224.30892641237006
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "yes",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1030.3495634882129
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "bicycle",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 499.4367444186937
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "fireplace",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 622.886031084694
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "wood",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1963.7531402261811
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "furniture",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 2776.363542211009
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "excavator",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1351.4335832372308
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "video_games",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 216.15211645478848
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "pub",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 149.8722035160754
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "appliances",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 672.8546547824517
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "optician",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 312.99893974745646
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "musical_instrument",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 404.9217873257585
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "clothes",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 867.9931946351426
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "general",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 220.0371204679832
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "computer",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 677.4275181693956
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "car_parts",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 838.9739334592596
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "window_blind",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 497.4381627116818
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "confectionery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 108.50480325741228
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "pet",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 247.4351046779193
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "carpet",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1405.8230338544818
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "pastry",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 454.16719224955887
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "cannabis",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 271.54140092851594
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "stationery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1239.8866678159684
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "frame",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 141.38688152679242
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "dry_cleaning",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 341.8689703674754
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "lighting",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 372.6671640548666
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "e-cigarette",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 110.13359346275683
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "mobile_phone",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 321.3893029142637
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "rental",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 588.2294021405396
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "butcher",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 142.8617653080728
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "motor_repair",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 206.38816935406066
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "tool_hire",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 654.2728523621336
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "music",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 142.4780106593389
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "alcohol",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 274.64957558596507
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "health",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 258.48624352831393
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "dairy",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 97.05276108463295
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "pet_grooming",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 151.8899798693601
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "honey",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 287.4761153124273
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "truck",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 2090.1865617318545
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "gift",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 202.9887590489816
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "caravan",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 688.8997461451218
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "bakery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 523.9143271064386
+    },
+    {
+      "theme": "shop",
+      "geometrie": "polygones",
+      "classe": "seafood",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 774.9218247067183
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "convenience",
+      "n": 59,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "clothes",
+      "n": 47,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "hairdresser",
+      "n": 46,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "supermarket",
+      "n": 19,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "car",
+      "n": 15,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "car_repair",
+      "n": 14,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "variety_store",
+      "n": 13,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "beauty",
+      "n": 13,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "furniture",
+      "n": 11,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "yes",
+      "n": 11,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "shoes",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "alcohol",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "sports",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "bicycle",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "jewelry",
+      "n": 8,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "department_store",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "optician",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "hardware",
+      "n": 7,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "pet",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "tattoo",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "mobile_phone",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "travel_agency",
+      "n": 6,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "bakery",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "second_hand",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "massage",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "butcher",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "laundry",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "paint",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "interior_decoration",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "books",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "art",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "chocolate",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "pastry",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "electronics",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "car_parts",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "trade",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "motorcycle",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "music",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "gift",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "games",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "computer",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "copyshop",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "confectionery",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "florist",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "wine",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "pawnbroker",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "doityourself",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "tea",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "medical_supply",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "pet_grooming",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "party",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "hairdresser_supply",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "e-cigarette",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "appliance",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "vacuum_cleaner",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "sewing",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "kiosk",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "coffee",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "cheese",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "erotic",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "seafood",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "antiques",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "newsagent",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "tobacco",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "locksmith",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "vacant",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "dry_cleaning",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "hobby",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "perfumery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "shoe_repair",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "tailor",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "frame",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "anime",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "food",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "bed",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "military_surplus",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "wool",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "printer_ink",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "money_lender",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "water",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "meditation",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "bookmaker",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "security",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "telecommunication",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "fabric",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "stationery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "batteries",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "catering",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "garden_centre",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "stones",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "gas",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "prefab_buildings",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "funeral_directors",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "swimming_pool",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "musical_instrument",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "wholesale",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "cannabis",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "outdoor",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "baby_goods",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "video_games",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "houseware",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "bathroom_furnishing",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "tyres",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "boutique",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "grocery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "recreative_vehiculesaddr:province=QC",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "ticket",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "nutrition_supplements",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "storage_rental",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "pasta",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "electrical",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "shop",
+      "geometrie": "points",
+      "classe": "kitchen",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "picnic_site",
+      "n": 15,
+      "long_km": 0.0,
+      "aire_m2": 4031.988139770605
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "hotel",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 19493.985666689252
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "motel",
+      "n": 5,
+      "long_km": 0.0,
+      "aire_m2": 8554.462664593448
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "camp_site",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 453181.1706498086
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "viewpoint",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 175.27557898985106
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "caravan_site",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 487829.8759178496
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "spa_resort",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 873.0487047752831
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "museum",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1413.3255670016515
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "apartment",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 1245.3677786370972
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "polygones",
+      "classe": "attraction",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 251.73608467471786
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "artwork",
+      "n": 36,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "information",
+      "n": 28,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "viewpoint",
+      "n": 15,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "picnic_site",
+      "n": 9,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "guest_house",
+      "n": 4,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "museum",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "hotel",
+      "n": 3,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "motel",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "attraction",
+      "n": 2,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "apartment",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    },
+    {
+      "theme": "tourism",
+      "geometrie": "points",
+      "classe": "gallery",
+      "n": 1,
+      "long_km": 0.0,
+      "aire_m2": 0.0
+    }
+  ],
+  "poi_total": 4907,
+  "poi_familles": {
+    "amenity": 4013,
+    "healthcare": 96,
+    "shop": 651,
+    "tourism": 147
+  },
+  "poi_noms": {
+    "amenity": 757,
+    "healthcare": 93,
+    "shop": 617,
+    "tourism": 65
+  },
+  "poi_multithemes": {
+    "1": 4827,
+    "2": 80
+  },
+  "poi_occurrences": 4987,
+  "bat_aire_sum_m2": 11741780.764174577,
+  "bat_aire_mediane_m2": 134.4609264784376,
+  "routes_km": 2996.404307503713,
+  "grid_routes_km": 2996.404307503713,
+  "grid_n": 840,
+  "grid_occupee": 465,
+  "grid_max_bat": {
+    "cell_id": "-276_162",
+    "batiments": 1151,
+    "bat_adresse": 464,
+    "poi": 44,
+    "poi_nom": 7,
+    "km_voies": 16.48924450972457,
+    "km_principales": 9.889761190514166,
+    "km_vitesse": 4.788669448722825,
+    "pct_adresse": 40.312771503040835,
+    "pct_nom_poi": 15.909090909090908,
+    "pct_vitesse_km": 48.42047605068473,
+    "occupee": 1
+  },
+  "grid_max_poi": {
+    "cell_id": "-269_160",
+    "batiments": 416,
+    "bat_adresse": 264,
+    "poi": 212,
+    "poi_nom": 60,
+    "km_voies": 41.51175810571647,
+    "km_principales": 7.471524227579163,
+    "km_vitesse": 5.241404716193361,
+    "pct_adresse": 63.46153846153846,
+    "pct_nom_poi": 28.30188679245283,
+    "pct_vitesse_km": 70.15174623734868,
+    "occupee": 1
+  },
+  "grid_max_voie": {
+    "cell_id": "-269_160",
+    "batiments": 416,
+    "bat_adresse": 264,
+    "poi": 212,
+    "poi_nom": 60,
+    "km_voies": 41.51175810571647,
+    "km_principales": 7.471524227579163,
+    "km_vitesse": 5.241404716193361,
+    "pct_adresse": 63.46153846153846,
+    "pct_nom_poi": 28.30188679245283,
+    "pct_vitesse_km": 70.15174623734868,
+    "occupee": 1
+  },
+  "grid_n_bat": 381,
+  "grid_n_poi": 196,
+  "grid_n_voie": 463,
+  "grid_adr_eligible": 319,
+  "grid_poi_eligible": 124,
+  "extent": [
+    -287000.0,
+    149000.0,
+    -257000.0,
+    177000.0
+  ],
+  "qgis": "3.40.6-Bratislava"
 }
