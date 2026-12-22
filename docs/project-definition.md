@@ -69,3 +69,22 @@ Plusieurs éléments devront être pris en compte au cours du projet :
 
 Les questions relatives aux formats de données, aux méthodes d'extraction et aux indicateurs retenus seront discutées et validées par les membres de l'équipe au fur et à mesure de l'avancement du projet.
 
+## État final du projet
+
+Le projet « Exploitation et évaluation de la qualité des données géographiques OpenStreetMap à Sherbrooke » a été réalisé par Aminata Sy et Mamadou Sarr.
+
+Les objectifs d'acquisition, de préparation, d'analyse de la qualité interne des données, de cartographie et de documentation ont été atteints pour les thèmes étudiés.
+
+### Livrables réalisés
+
+- Base de données géographiques structurée.
+- Projet QGIS fonctionnel.
+- Neuf cartes thématiques.
+- Indicateurs de qualité et tableaux statistiques.
+- Scripts Python reproductibles.
+- Tests automatisés.
+- Tableau de bord interactif.
+- Rapport scientifique final.
+
+Les livrables sont accessibles dans le dépôt GitHub et la release v1.0.0.
+
