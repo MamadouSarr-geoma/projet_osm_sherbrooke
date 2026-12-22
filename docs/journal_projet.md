@@ -1,5 +1,26 @@
 # Journal de projet
+## 21 décembre 2026 — Réalisation et publication du projet
 
+**Équipe :** Aminata Sy et Mamadou Sarr.
+
+### Travaux réalisés
+- Acquisition et préparation des données OpenStreetMap.
+- Reprojection des couches en EPSG:32198.
+- Évaluation de la qualité géométrique et attributaire.
+- Calcul des indicateurs et réalisation des analyses spatiales.
+- Production de neuf cartes thématiques.
+- Création du projet QGIS et du tableau de bord.
+- Exécution des tests automatisés.
+- Rédaction du rapport scientifique.
+- Publication des scripts, des résultats et des livrables sur GitHub.
+
+### Difficultés rencontrées
+- Échec de l'acquisition du thème leisure.
+- Absence de référentiel indépendant pour évaluer l'exactitude externe.
+
+### Prochaines étapes
+- Relecture et validation du projet par les deux membres de l'équipe.
+- Préparation de la présentation finale et remise du travail.
 **Équipe : Aminata Sy et Mamadou Sarr.** Les actions techniques ci-dessous ont été effectuées sur l'archive reçue. La vérification et la validation finale par l'équipe restent à faire.
 
 | Référence | Décision / résultat | Statut |
