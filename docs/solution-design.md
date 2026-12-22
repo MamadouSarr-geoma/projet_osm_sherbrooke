@@ -56,3 +56,31 @@ Des vérifications seront réalisées à différentes étapes du traitement afin
 | Vérification des résultats | Comparer les tableaux d'indicateurs et les représentations cartographiques avec les données sources. | Obtenir des résultats cohérents et interprétables. |
 
 Les tests seront effectués après l'acquisition et la préparation des données. Les anomalies observées, les corrections éventuellement réalisées et les limites constatées seront documentées dans le rapport final.
+
+
+## Solution finale mise en œuvre
+
+La solution repose sur QGIS, Python et PyQGIS. Les traitements sont organisés selon une chaîne reproductible comprenant :
+
+1. L'acquisition et l'inventaire des données OSM.
+2. La sélection des entités selon leurs attributs thématiques.
+3. La vérification des géométries et la reprojection en EPSG:32198.
+4. Le calcul des indicateurs de qualité géométrique et attributaire.
+5. L'analyse spatiale à partir d'une grille de 1 km.
+6. La production cartographique.
+7. La génération automatique du rapport et du tableau de bord.
+8. La validation technique par des tests automatisés.
+
+### Architecture des scripts
+
+| Script | Fonction |
+|---|---|
+| traitement.py | Préparation et analyse des données |
+| cartographie.py | Création du projet QGIS et des cartes |
+| rapport.py | Génération du rapport scientifique |
+| dashboard.py | Génération du tableau de bord |
+| verification.py | Contrôles automatisés |
+
+La solution finale comprend 46 couches QGIS, neuf mises en page cartographiques, les résultats statistiques et un rapport scientifique de 16 pages.
+
+La portabilité du projet a été testée avec succès.
