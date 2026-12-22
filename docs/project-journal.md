@@ -1,5 +1,26 @@
 # Journal du projet
+## 21 décembre 2026 — Réalisation et publication du projet
 
+**Équipe :** Aminata Sy et Mamadou Sarr.
+
+### Travaux réalisés
+- Acquisition et préparation des données OpenStreetMap.
+- Reprojection des couches en EPSG:32198.
+- Évaluation de la qualité géométrique et attributaire.
+- Calcul des indicateurs et réalisation des analyses spatiales.
+- Production de neuf cartes thématiques.
+- Création du projet QGIS et du tableau de bord.
+- Exécution des tests automatisés.
+- Rédaction du rapport scientifique.
+- Publication des scripts, des résultats et des livrables sur GitHub.
+
+### Difficultés rencontrées
+- Échec de l'acquisition du thème leisure.
+- Absence de référentiel indépendant pour évaluer l'exactitude externe.
+
+### Prochaines étapes
+- Relecture et validation du projet par les deux membres de l'équipe.
+- Préparation de la présentation finale et remise du travail.
 L’étudiant ou l’assistant IA peut rédiger les entrées. L’assistant ne consigne que les travaux réellement réalisés ; il distingue les décisions confirmées des propositions, questions ouvertes et décisions à suivre. Ajoutez les entrées de la plus récente en haut et copiez le modèle en fin de document pour chaque nouvelle entrée.
 
 ## 2026-11-16 — Création du modèle de dépôt de projet
