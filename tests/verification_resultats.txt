@@ -1,0 +1,4 @@
+Projet QGIS : 46 couches valides; 9 mises en page.
+Intégrité SQLite, SHA-256 des bruts, SCR, identifiants POI et bilans de grille : OK.
+Géométries traitées vérifiées: 93207 ; lignes non simples à examiner: 154
+Toutes les assertions sont réussies.
