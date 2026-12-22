@@ -43,3 +43,22 @@ Le système de coordonnées projeté définitif sera choisi en fonction du terri
 Une exploration initiale sera réalisée afin d'identifier les problèmes éventuels. Des vérifications géométriques et attributaires seront ensuite effectuées pour évaluer la qualité des données disponibles.
 
 Les constats définitifs seront présentés après l'acquisition et l'analyse des jeux de données.
+
+## Bilan final des données
+
+Les données ont été acquises depuis OpenStreetMap à l'aide de QuickOSM et enregistrées dans 16 fichiers GeoPackage.
+
+| Caractéristique | Résultat |
+|---|---|
+| Enregistrements bruts | 97 481 |
+| Enregistrements retenus | 93 207 |
+| Enregistrements exclus après sélection | 4 274 |
+| SCR initial | EPSG:4326 |
+| SCR de traitement | EPSG:32198 |
+| Géométries invalides selon GEOS | 0 |
+| Lignes non simples à examiner | 154 |
+| Géométries identiques à examiner | 13 |
+
+Les données brutes ont été conservées séparément des données traitées. Le corpus complet est disponible dans la release v1.0.0 du dépôt.
+
+L'absence du thème leisure, d'une limite municipale officielle et de données de référence indépendantes constitue une limite de l'étude.
