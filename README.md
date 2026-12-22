@@ -192,3 +192,39 @@ Les données géographiques utilisées dans ce projet proviendront principalemen
 Les sources de données, les licences, les références méthodologiques et les contributions externes seront précisées dans la documentation du projet.
 
 Nous remercions les contributeurs d'OpenStreetMap pour la mise à disposition des données géographiques collaboratives.
+
+
+## Résultats et livrables
+
+Projet réalisé par **Aminata Sy et Mamadou Sarr**.
+
+L'étude repose sur 97 481 enregistrements OpenStreetMap, dont 93 207 ont été retenus après préparation et sélection thématique.
+
+| Indicateur | Résultat |
+|---|---:|
+| Polygones de bâtiments | 59 484 |
+| Longueur du réseau viaire | 2 996,4 km |
+| Points d'intérêt uniques | 4 907 |
+| Cartes thématiques | 9 |
+
+## Téléchargement du projet complet
+
+Le projet QGIS, les données géographiques, les scripts, les cartes et le rapport sont disponibles dans la section **Releases**, version **v1.0.0**.
+
+Pour consulter le projet, télécharger l'archive ZIP, la décompresser entièrement et ouvrir `Projet_OSM_Sherbrooke.qgz` dans QGIS.
+
+## Validation technique
+
+Les contrôles automatisés portent sur l'intégrité des données, la validité géométrique, les systèmes de coordonnées, les identifiants, la cohérence des indicateurs et la portabilité du projet QGIS.
+
+Les scripts et les résultats des tests sont disponibles dans les dossiers `src` et `tests`.
+
+## Limites
+
+L'évaluation concerne la qualité interne des données OSM. L'exhaustivité et l'exactitude positionnelle n'ont pas été validées à l'aide d'un référentiel indépendant. Les données du thème `leisure` n'ont pas été acquises.
+
+## Source des données
+
+© Contributeurs OpenStreetMap — Licence ODbL.
+
+https://www.openstreetmap.org/copyright
